@@ -1,0 +1,2 @@
+Zip contains the ready project. Update mockData.js to include your full name if you want the repo to show your name.
+Create the PDF required by the company with GitHub repo link (you can upload this zip to a new GitHub repo), and include the demo video link.
